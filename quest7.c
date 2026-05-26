@@ -15,6 +15,7 @@ void main()
     for (int i = 0; i < 2; i++){
         for (int o = 0; o < 2; o++){
             printf("\n %d",matrizC[i][o]);
+            printf("\n EWFjeweifjewiof");
         }
         
     }
